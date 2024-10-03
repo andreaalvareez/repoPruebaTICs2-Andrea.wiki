@@ -1,0 +1,2 @@
+[https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zara.com/es/gl/&ved=2ahUKEwjP-v7Kg_KIAxWhR_EDHesSGeIQFnoECAgQAQ&usg=AOvVaw3B_JwYebWZLECjQNNctxdy](web)
+[https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.pullandbear.com/es/&ved=2ahUKEwi1zIftg_KIAxVFRPEDHRBUPboQFnoECAgQAQ&usg=AOvVaw1wFATtGymy6w_VBeQ5PXU6](web)
